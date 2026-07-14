@@ -302,8 +302,11 @@ unregisterRunners: true
 
 rbac:
   create: false
-  serviceAccount: "gitlab-deployer"
   clusterWideAccess: false
+
+serviceAccount:
+  create: false
+  name: gitlab-deployer
 
 runners:
   config: |
@@ -313,10 +316,6 @@ runners:
         service_account = "gitlab-deployer"
         ttlSecondsAfterFinished = 300
         image = "ubuntu:22.04"
-      [runners.cache]
-        type = "s3"
-        [runners.cache.s3]
-        [runners.cache.gcs]
 
 ```
 
