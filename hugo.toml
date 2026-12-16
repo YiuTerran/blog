@@ -2,8 +2,7 @@ title = "思海沉钩"
 baseURL = "https://yiuterran.github.io/blogs/"
 theme = [ "FixIt" ]
 defaultContentLanguage = "zh-cn"
-languageCode = "zh-CN"
-languageName = "简体中文"
+locale = "zh-CN"
 hasCJKLanguage = true
 copyright = ""
 enableRobotsTXT = true
@@ -253,26 +252,13 @@ category = "categories"
 tag = "tags"
 collection = "collections"
 
-
 [params]
-version = "0.3.X"
+version = "1.0.X"
 description = "一些工作学习笔记"
-keywords = [ ]
-defaultTheme = "auto"
-fingerprint = ""
-dateFormat = "2006-01-02"
-images = [ ]
-enablePWA = false
-externalIcon = false
-capitalizeTitles = false
-withSiteTitle = true
-titleDelimiter = "-"
-indexWithSubtitle = false
-summaryPlainify = false
-enableTranslationMerge = false
-disableThemeInject = false
-admonition = { }
-taskList = { }
+capitalize_titles = false
+auto_bookmark = true
+collection_list = true
+author_archive = false
 
 
 [params.author]
@@ -282,340 +268,65 @@ link = "https://gravatar.com/afxmessagebox"
 avatar = "https://avatars.githubusercontent.com/u/5930695?v=4"
 
 
-[params.gitInfo]
+[params.git_info]
 repo = "YiuTerran/blog"
 branch = "monolingual"
-dir = "content"
-issueTpl = "title=[BUG]%20{title}&body=|Field|Value|%0A|-|-|%0A|Title|{title}|%0A|URL|{URL}|%0A|Filename|{sourceURL}|"
 
 
 [params.app]
-title = "思海沉钩"
-noFavicon = false
-svgFavicon = ""
-iconColor = "#5bbad5"
-tileColor = "#da532c"
+name = "思海沉钩"
+tile_color = "#da532c"
 
 
-[params.app.themeColor]
+[params.app.theme_color]
 light = "#f8f8f8"
 dark = "#252627"
 
 
-[params.search]
-enable = true
-type = "fuse"
-contentLength = 4_000
-placeholder = ""
-maxResultLength = 10
-snippetLength = 30
-highlightTag = "em"
-absoluteURL = false
-
-
-[params.search.algolia]
-index = ""
-appID = ""
-searchKey = ""
-
-
-[params.search.fuse]
-isCaseSensitive = false
-minMatchCharLength = 2
-findAllMatches = false
-location = 0
-threshold = 0.3
-distance = 100
-ignoreLocation = false
-useExtendedSearch = false
-ignoreFieldNorm = false
-
-
-[params.cse]
-engine = ""
-resultsPage = "/search/"
-bing = { }
-
-
-[params.cse.google]
-cx = ""
-
-
-[params.header]
-desktopMode = "sticky"
-mobileMode = "auto"
-
-
-[params.header.title]
-logo = ""
-name = ""
-pre = ""
-post = ""
-typeit = false
-
-
-[params.header.subtitle]
-name = ""
-typeit = false
-
-
-[params.breadcrumb]
-enable = false
-sticky = false
-showHome = false
-separator = "/"
-capitalize = true
-
-
-[params.navigation]
-inSection = false
-reverse = false
-
-
-[params.footer]
-enable = true
-copyright = true
-author = true
-since = ""
-gov = ""
-icp = ""
-license = ""
-
-
-[params.footer.powered]
-enable = true
-hugoLogo = true
-themeLogo = true
-
-
-[params.footer.siteTime]
-enable = false
-animate = true
-icon = "fa-solid fa-heartbeat"
-pre = ""
-value = ""
-
-
-[params.footer.order]
-powered = 0
-copyright = 0
-statistics = 0
-visitor = 0
-beian = 0
-
-
-[params.archives]
-paginate = 20
-dateFormat = "01-02"
-
-
-[params.section]
-paginate = 20
-dateFormat = "01-02"
-
-
-[params.section.feed]
-limit = -1
-fullText = false
-
-
-[params.list]
-paginate = 20
-dateFormat = "01-02"
-
-
-[params.list.feed]
-limit = -1
-fullText = false
-
-
-[params.recentlyUpdated]
-archives = true
-section = true
-list = true
-days = 30
-maxCount = 10
-
-
-[params.tagcloud]
-enable = false
-min = 14
-max = 32
-peakCount = 10
-orderby = "name"
+[params.link]
+external_icon = false
 
 
 [params.home.profile]
 enable = true
-gravatarEmail = "yaotairan@gmail.com"
-avatarURL = ""
-avatarMenu = ""
 title = "不为无益之事，何遣有涯之生"
-subtitle = ""
-typeit = true
-social = true
-disclaimer = ""
+gravatar_email = "yaotairan@gmail.com"
 
 
-[params.home.posts]
+[params.toc]
+end_level = 4
+
+
+[params.post_link]
+markdown = false
+source = false
+edit = false
+report = false
+editor = ""
+
+
+[params.reading_progress]
 enable = true
-paginate = 6
 
 
-[params.social]
-GitHub = "https://github.com/YiuTerran"
-Linkedin = ""
-Twitter = ""
-Instagram = ""
-Facebook = ""
-Telegram = ""
-Medium = ""
-Gitlab = ""
-Youtubelegacy = ""
-Youtubecustom = ""
-Youtubechannel = ""
-Tumblr = ""
-Quora = ""
-Keybase = ""
-Pinterest = ""
-Reddit = ""
-Codepen = ""
-FreeCodeCamp = ""
-Bitbucket = ""
-Stackoverflow = ""
-Weibo = ""
-Odnoklassniki = ""
-VK = ""
-Flickr = ""
-Xing = ""
-Snapchat = ""
-Soundcloud = ""
-Spotify = ""
-Bandcamp = ""
-Paypal = ""
-Fivehundredpx = ""
-Mix = ""
-Goodreads = ""
-Lastfm = ""
-Foursquare = ""
-Hackernews = ""
-Kickstarter = ""
-Patreon = ""
-Steam = ""
-Twitch = ""
-Strava = ""
-Skype = ""
-Whatsapp = ""
-Zhihu = ""
-Douban = ""
-Angellist = ""
-Slidershare = ""
-Jsfiddle = ""
-Deviantart = ""
-Behance = ""
-Dribbble = ""
-Wordpress = ""
-Vine = ""
-Googlescholar = ""
-Researchgate = ""
-Mastodon = ""
-Thingiverse = ""
-Devto = ""
-Gitea = ""
-XMPP = ""
-Matrix = ""
-Bilibili = ""
-ORCID = ""
-Liberapay = ""
-Ko-Fi = ""
-BuyMeaCoffee = ""
-Linktree = ""
-QQ = "83962842"
-QQGroup = ""
-Diaspora = ""
-CSDN = ""
-Discord = ""
-DiscordInvite = ""
-Lichess = ""
-Pleroma = ""
-Kaggle = ""
-MediaWiki = ""
-Plume = ""
-HackTheBox = ""
-RootMe = ""
-Feishu = ""
-TryHackMe = ""
-Douyin = ""
-TikTok = ""
-Credly = ""
-Bluesky = ""
-Phone = ""
-Email = "yaotairan@gmail.com"
-RSS = true
+[params.comment]
+enable = true
 
 
-[params.typeit]
-speed = 100
-cursorSpeed = 1_000
-cursorChar = "|"
-duration = -1
-loop = false
+[params.comment.giscus]
+enable = true
+repo = "YiuTerran/blog"
+repo_id = "R_kgDOG6oUpg"
+category = "Announcements"
+category_id = "DIC_kwDOG6oUps4CwqQQ"
+mapping = "pathname"
+lang = "zh-CN"
+lazy_load = false
 
 
-[params.mermaid]
-cdn = ""
-zenuml = ""
-themes = [ "default", "dark" ]
-securityLevel = "loose"
-look = "handDrawn"
-fontFamily = ""
-layoutLoaders = [ ]
-layout = "dagre"
-
-
-[params.repoVersion]
-url = "https://github.com/hugo-fixit/FixIt/releases/tag/v"
-name = "FixIt"
-
-
-[params.pangu]
-enable = false
-selector = "article"
-
-
-[params.watermark]
-enable = false
-content = ""
-opacity = 0.1
-width = 150
-height = 20
-rowSpacing = 60
-colSpacing = 30
-rotate = 15
-fontSize = 0.85
-fontFamily = "inherit"
-
-
-[params.busuanzi]
-enable = false
-source = "https://vercount.one/js"
-siteViews = true
-pageViews = true
-
-
-[params.verification]
-google = ""
-bing = ""
-yandex = ""
-pinterest = ""
-baidu = ""
-so = ""
-sogou = ""
-
-
-[params.seo]
-image = ""
-thumbnailUrl = ""
+[params.footer.powered]
+hugo_logo = true
+theme_logo = true
 
 
 [params.analytics]
@@ -624,465 +335,9 @@ enable = true
 
 [params.analytics.google]
 id = "G-C0R8DENDJ0"
-anonymizeIP = true
 
 
-[params.cookieconsent]
-enable = true
-
-
-[params.cookieconsent.content]
-message = ""
-dismiss = ""
-link = ""
-
-
-[params.cdn]
-data = ""
-
-
-[params.compatibility]
-polyfill = false
-objectFit = false
-
-
-[params.githubCorner]
-enable = false
-permalink = "https://github.com/hugo-fixit/FixIt"
-title = "View source on GitHub"
-position = "right"
-
-
-[params.gravatar]
-enable = false
-host = "www.gravatar.com"
-style = ""
-
-
-[params.backToTop]
-enable = true
-scrollpercent = false
-
-
-[params.readingProgress]
-enable = true
-start = "left"
-position = "top"
-reversed = false
-light = ""
-dark = ""
-height = "2px"
-
-
-[params.pace]
-enable = false
-color = "blue"
-theme = "minimal"
-
-
-[params.postChat]
-enable = false
-key = ""
-userMode = "iframe"
-addButton = true
-defaultInput = false
-left = ""
-bottom = ""
-width = ""
-height = ""
-fill = ""
-backgroundColor = ""
-upLoadWeb = true
-showInviteLink = true
-userTitle = ""
-userDesc = ""
-blackDom = [ ]
-frameWidth = ""
-frameHeight = ""
-userIcon = ""
-defaultChatQuestions = [ ]
-defaultSearchQuestions = [ ]
-hotWords = true
-
-
-[params.postSummary]
-enable = false
-key = ""
-title = ""
-theme = ""
-postURL = ""
-blacklist = ""
-wordLimit = 1_000
-typingAnimate = true
-beginningText = ""
-loadingText = true
-
-
-[params.feed]
-limit = 10
-fullText = true
-
-
-[params.feed.follow]
-feedId = ""
-userId = ""
-
-
-[params.image]
-cacheRemote = false
-optimise = false
-
-
-[params.jsonViewer]
-enable = true
-expandDepth = 1
-copyable = true
-sort = false
-boxed = true
-
-
-[params.customPartials]
-head = [ ]
-menuDesktop = [ ]
-menuMobile = [ ]
-profile = [ ]
-aside = [ ]
-comment = [ ]
-footer = [ ]
-widgets = [ ]
-assets = [ ]
-postTocBefore = [ ]
-postTocAfter = [ ]
-postContentBefore = [ ]
-postContentAfter = [ ]
-postFooterBefore = [ ]
-postFooterAfter = [ ]
-
-
-[params.dev]
-enable = false
-c4u = false
-
-
-[params.page]
-authorAvatar = true
-hiddenFromHomePage = false
-hiddenFromSearch = false
-hiddenFromRelated = false
-hiddenFromFeed = false
-twemoji = false
-lightgallery = false
-ruby = true
-fraction = true
-fontawesome = true
-license = '<a rel="license external nofollow noopener noreferrer" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a>'
-linkToMarkdown = false
-linkToSource = false
-linkToEdit = false
-linkToReport = false
-linkToVscode = false
-pageStyle = "normal"
-autoBookmark = true
-wordCount = true
-readingTime = true
-endFlag = ""
-instantPage = false
-collectionList = true
-collectionNavigation = false
-
-
-[params.page.repost]
-enable = false
-url = ""
-
-
-[params.page.toc]
-enable = true
-keepStatic = false
-auto = true
-position = "right"
-ordered = false
-startLevel = 2
-endLevel = 4
-decreaseH1 = false
-
-
-[params.page.expirationReminder]
-enable = false
-reminder = 90
-warning = 180
-closeComment = false
-
-
-[params.page.heading]
-capitalize = false
-
-
-[params.page.heading.number]
-enable = false
-onlyMainSection = true
-
-
-[params.page.heading.number.format]
-h1 = "{title}"
-h2 = "{h2} {title}"
-h3 = "{h2}.{h3} {title}"
-h4 = "{h2}.{h3}.{h4} {title}"
-h5 = "{h2}.{h3}.{h4}.{h5} {title}"
-h6 = "{h2}.{h3}.{h4}.{h5}.{h6} {title}"
-
-
-[params.page.math]
-enable = true
-type = "katex"
-
-
-[params.page.math.katex]
-copyTex = true
-throwOnError = false
-errorColor = "#ff4949"
-macros = { }
-
-
-[params.page.math.mathjax]
-cdn = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
-packages = { }
-macros = { }
-
-
-[params.page.math.mathjax.loader]
-load = [ "ui/safe" ]
-paths = { }
-
-
-[params.page.math.mathjax.options]
-enableMenu = true
-skipHtmlTags = [
-"script",
-"noscript",
-"style",
-"textarea",
-"pre",
-"code",
-"math",
-"select",
-"option",
-"mjx-container"
-]
-ignoreHtmlClass = "mathjax_ignore"
-includeHtmlTags = { }
-
-
-[params.page.code]
-enable = true
-copy = true
-edit = true
-maxShownLines = 10
-
-
-[params.page.mapbox]
-accessToken = ""
-lightStyle = "mapbox://styles/mapbox/light-v11"
-darkStyle = "mapbox://styles/mapbox/dark-v11"
-navigation = true
-geolocate = true
-scale = true
-fullscreen = true
-
-
-[params.page.related]
-enable = false
-count = 5
-position = [ "aside", "footer" ]
-
-
-[params.page.reward]
-enable = false
-animation = false
-position = "after"
-mode = "static"
-ways = { }
-
-
-[params.page.share]
-enable = true
-Twitter = true
-Facebook = true
-Linkedin = false
-Whatsapp = false
-Pinterest = false
-Tumblr = false
-HackerNews = false
-Reddit = false
-VK = false
-Buffer = false
-Xing = false
-Line = false
-Instapaper = false
-Pocket = false
-Flipboard = false
-Weibo = true
-Myspace = false
-Blogger = false
-Baidu = false
-Odnoklassniki = false
-Evernote = false
-Skype = false
-Trello = false
-Mix = false
-
-
-[params.page.comment]
-enable = true
-
-
-[params.page.comment.artalk]
-enable = false
-server = "https://yourdomain"
-site = "默认站点"
-useBackendConf = false
-placeholder = ""
-noComment = ""
-sendBtn = ""
-editorTravel = true
-flatMode = "auto"
-lightgallery = false
-locale = ""
-emoticons = ""
-nestMax = 2
-nestSort = "DATE_ASC"
-vote = true
-voteDown = false
-uaBadge = true
-listSort = true
-imgUpload = true
-preview = true
-versionCheck = true
-
-
-[params.page.comment.disqus]
-enable = false
-shortname = ""
-
-
-[params.page.comment.gitalk]
-enable = false
-owner = ""
-repo = ""
-clientId = ""
-clientSecret = ""
-
-
-[params.page.comment.valine]
-enable = false
-appId = ""
-appKey = ""
-placeholder = ""
-avatar = "mp"
-meta = [ "nick", "mail", "link" ]
-requiredFields = [ ]
-pageSize = 10
-lang = ""
-visitor = true
-recordIP = true
-highlight = true
-enableQQ = false
-serverURLs = ""
-emoji = ""
-commentCount = true
-
-
-[params.page.comment.waline]
-enable = false
-serverURL = ""
-pageview = false
-emoji = [ "//unpkg.com/@waline/emojis@1.1.0/weibo" ]
-meta = [ "nick", "mail", "link" ]
-requiredMeta = [ ]
-login = "enable"
-wordLimit = 0
-pageSize = 10
-imageUploader = false
-highlighter = false
-comment = false
-texRenderer = false
-search = false
-recaptchaV3Key = ""
-turnstileKey = ""
-reaction = false
-
-
-[params.page.comment.facebook]
-enable = false
-width = "100%"
-numPosts = 10
-appId = ""
-languageCode = ""
-
-
-[params.page.comment.telegram]
-enable = false
-siteID = ""
-limit = 5
-height = ""
-color = ""
-colorful = true
-dislikes = false
-outlined = false
-
-
-[params.page.comment.commento]
-enable = false
-
-
-[params.page.comment.utterances]
-enable = false
-repo = ""
-issueTerm = "pathname"
-label = ""
-lightTheme = "github-light"
-darkTheme = "github-dark"
-
-
-[params.page.comment.twikoo]
-enable = false
-envId = ""
-region = ""
-path = ""
-visitor = true
-commentCount = true
-lightgallery = false
-katex = false
-
-
-[params.page.comment.giscus]
-enable = true
-repo = "YiuTerran/blog"
-repoId = "R_kgDOG6oUpg"
-category = "Announcements"
-categoryId = "DIC_kwDOG6oUps4CwqQQ"
-mapping = "pathname"
-origin = "https://giscus.app"
-strict = "0"
-term = ""
-reactionsEnabled = "1"
-emitMetadata = "0"
-inputPosition = "bottom"
-lang = "zh-CN"
-lightTheme = "light"
-darkTheme = "dark"
-lazyLoad = false
-
-
-[params.page.library]
-css = { }
-js = { }
-
-
-[params.page.seo]
-images = [ ]
-
-
-[params.page.seo.publisher]
-name = ""
-logoUrl = ""
+[params.social]
+GitHub = "YiuTerran"
+QQ = "83962842"
+Email = "yaotairan@gmail.com"
